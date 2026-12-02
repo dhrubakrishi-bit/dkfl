@@ -1,4 +1,4 @@
-# DKFL V17 - Render temporary online testing
+# DKFL V18 - Render temporary online testing
 FROM python:3.12-slim
 WORKDIR /app
 COPY dkfl-runtime.zip /tmp/dkfl-runtime.zip
